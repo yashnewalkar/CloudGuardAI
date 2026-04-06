@@ -1,10 +1,71 @@
-# CloudGuard AI - Infrastructure Risk Scanner
+🚀 CloudGuard AI – Advanced Infrastructure Risk Scanner
 
-> **⚠️ PROPRIETARY SOFTWARE - ALL RIGHTS RESERVED**  
-> **© 2025 chavanarya36**  
-> This repository is available for **viewing and educational purposes only**.  
-> Redistribution, modification, commercial use, or claiming credit is **strictly prohibited**.  
-> See [LICENSE](LICENSE) for full terms. Unauthorized use will result in legal action.
+🔍 Overview
+
+CloudGuard AI is an AI-powered cloud security analysis tool designed to detect vulnerabilities and misconfigurations in infrastructure setups. It leverages machine learning models to provide intelligent insights and enhance cloud security posture.
+
+---
+
+⚙️ Features
+
+- 🔐 Infrastructure risk detection
+- 🤖 Machine Learning-based predictions
+- 📊 Interactive dashboard using Streamlit
+- 📁 Single file analysis support
+- ⚡ Real-time scanning and results
+
+---
+
+🛠️ Tech Stack
+
+- Python
+- Streamlit
+- Scikit-learn
+- Pandas, NumPy
+- Plotly
+
+---
+
+🚀 How to Run Locally
+
+git clone https://github.com/yashnewalkar/CloudGuardAI.git
+cd CloudGuardAI
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+---
+
+📊 Project Structure
+
+- "app.py" → Main application
+- "models_artifacts" → ML models
+- "pipeline" → Data processing & prediction
+- "scanners" → Security scanning modules
+- "utils" → Helper functions
+
+---
+
+🎯 Use Case
+
+This project helps organizations:
+
+- Identify cloud misconfigurations
+- Detect security vulnerabilities
+- Improve infrastructure security using AI
+
+---
+
+👨‍💻 Author
+
+Yash Newalkar
+
+---
+
+⭐ Future Improvements
+
+- Multi-cloud support
+- Advanced threat detection
+- API integration
 
 ---
 
